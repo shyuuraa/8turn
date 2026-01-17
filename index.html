@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> 8TURN Profile | Kpop group </title>
+    <style>
+        .head {box-sizing: border-box;font-family: arial;}
+        .body {margin: 0; background-color: #0b0b0b;}
+        .top-bar {background: #1111; color: #ffb347;}
+        .header {background: linear-gradient(90deg, #ff8c1a, #ffb347);color: black;padding: 15px 20px;display: flex;justify-content: space-between;align-items: center;}
+        .nav {background: #1a1a1a;padding: 10px 20px;display: flex;gap: 15px;}
+        .nav a {color: #ff8c1a; text-decoration: none;font-weight: bold;}
+        .container {display: grid;grid-template-columns: 220px 1fr 240px;gap: 20px;padding: 20px;}
+        .top-bar {display: none;}
+        .sidebar {background: #1a1a1a;padding: 15px;border-left: 4px solid #ff8c1a;}
+        .sidebar h3 {margin-top: 0;color: #ffb347;}
+        .content {display: grid;grid-template-columns: repeat(2, 1fr);gap: 20px;}
+        .card {background: #141414;padding: 10px;border-top: 4px solid #ff8c1a;}
+        .card.large {grid-column: span 2;}
+        .card img {width: 100%;height: 220px;object-fit: cover;}
+        .card h2, .card h3 {margin: 10px 0 5px;color: ffb347;}
+        .card p {color: #b3b3b3;}
+        .ads .ad-box {background: #1a1a1a;height: 300px;display: flex;justify-content: center;align-items: center;color: #ff8c1a;}
+        .footer {background: #000;color: #ffb347;text-align: center;padding: 50px;margin-top: 20px;}
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+    <a href="index.html">Kpop Profiles</a>
+    <a href="members.html">8TURN Members</a>
+    <a href="facts.html">8TURN Facts</a>
+    <a href="discography.html">8TURN Discography</a>
+</div>
+
+<header class="header">
+    <div class="logo">8TURN Profiles</div>
+    <input type="text" placeholder="Search member, song...">
+</header>
+
+<nav class="nav">
+    <a href="index.html">PROFILE</a>
+    <a href="members.html">MEMBERS</a>
+    <a href="discography.html">DISCOGRAPHY</a>
+    <a href="facts.html">FACTS</a>
+    <a href="galleries.html">GALLERY</a>
+</nav>
+
+<!-- MAIN LAYOUT -->
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h3>8TURN Info</h3>
+        <ul>
+            <li>Debut: 2023</li>
+            <li>Company: MNH Entertainment</li>
+            <li>Members: 8</li>
+            <li>Fandom: TURNING</li>
+        </ul>
+    </aside>
+
+    <!-- CONTENT -->
+    <main class="content">
+
+        <!-- GROUP CARD -->
+        <div class="card large">
+            <img src="8turn.logo.jpg" alt="8TURN">
+            <h2 style="color: orange;">8TURN (에잇턴)</h2>
+            <p>
+                8TURN là nhóm nhạc nam Hàn Quốc gồm 8 thành viên trực thuộc 
+                <b>MNH Entertainment</b>. Nhóm debut năm 2023 với concept trẻ trung,
+                năng động và hip-hop.
+            </p>
+        </div>
+
+    </main>
+
+    <!-- ADS / EXTRA -->
+    <aside class="ads">
+        <div class="ad-box">8TURN Fan Zone</div>
+    </aside>
+
+</div>
+
+<footer class="footer">
+    © 2026 8TURN Profiles | Fanmade Website
+</footer>
+
+</body>
+</html>
